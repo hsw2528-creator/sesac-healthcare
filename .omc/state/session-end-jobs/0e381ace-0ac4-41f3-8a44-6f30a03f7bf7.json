@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "jobId": "e5e6ee0a-c9b7-4150-9093-67d0fe5868e2",
+  "sessionId": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+  "scopeKey": "8a7bc92b57029daeaf62a3002bf3a28a7d61553764e9f0637cb73d25e1744570",
+  "revision": 0,
+  "createdAt": "2026-12-10T02:12:59.969Z",
+  "updatedAt": "2026-12-10T02:12:59.969Z",
+  "producerGraceExpiresAt": "2026-12-10T02:13:29.971Z",
+  "bestEffortDeadlineAt": "2026-12-10T02:14:22.971Z",
+  "producers": {
+    "core": {
+      "state": "prepared",
+      "intentKey": "fb272bfb2400188aff63c4107eb08eef147ccd40d4c1903d14d32bb9fdd3c7ba",
+      "payloadDigest": "fb272bfb2400188aff63c4107eb08eef147ccd40d4c1903d14d32bb9fdd3c7ba"
+    },
+    "wiki": {
+      "state": "absent"
+    }
+  },
+  "actions": {
+    "foreground-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "1063174ad0693110348ba31a50f843d064a9b3025e8dbaa3fd0912764ccb5f66",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000
+    },
+    "wiki-capture": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "753eabc51fd7325da48ed678e4e47411c4af3f1e5173c9dde3b9d4585b03a61b",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000
+    },
+    "team-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "342cbb11bd43cced9a69ad2e63e19b0901cb798e12fca9fa553f5e3b09f97221",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000
+    },
+    "python-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "a88997d1eefc45b662e56e36e9bf26bb516f1f4feb964e184e83d43d99f0093a",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000
+    },
+    "reply-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "9f022fed0617556a51184ef2776145a1970ff63144e99e17737a1b11dfc43b70",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000
+    },
+    "callback": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "dfd359e288fbf2cb0a65625fad3864a68d7030cf8d5f16743249bdb18592463a",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000
+    },
+    "notification": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "fbbf2ea34f771a74747ab8cf6a95410cc5a1bb6056fd37a724e16aae1e39cd82",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000
+    },
+    "openclaw": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "dbc950cdcb577dd48870db5aa2f283a17d94f971af95812eabbd470d42b78604",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000
+    },
+    "spawn-next": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "pending",
+      "attempts": 0,
+      "idempotencyKey": "d90d84109d7b0442e249a484c898c92cd1445c7c07413526b267676d2c50c1c3",
+      "payload": {
+        "transcriptPath": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "0e381ace-0ac4-41f3-8a44-6f30a03f7bf7",
+          "transcript_path": "C:\\Users\\허선우\\.claude\\projects\\c--develop-sesac-healthcare\\0e381ace-0ac4-41f3-8a44-6f30a03f7bf7.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\허선우\\AppData\\Local\\Temp\\claude\\s\\219492167406\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000
+    }
+  },
+  "owner": null,
+  "phase": "collecting"
+}

@@ -1,0 +1,164 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1796798685761,
+  "projectRoot": "c:\\develop\\sesac-healthcare",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "src",
+      "tests"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "data": {
+      "path": "data",
+      "purpose": "Data files",
+      "fileCount": 0,
+      "lastAccessed": 1796798685513,
+      "keyFiles": []
+    },
+    "days": {
+      "path": "days",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1796798685514,
+      "keyFiles": []
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 8,
+      "lastAccessed": 1796798685516,
+      "keyFiles": [
+        "data_ledger.tsv",
+        "day02_worksheet.md",
+        "day04_questions.txt",
+        "day04_src_flu.txt",
+        "day04_syn001.txt"
+      ]
+    },
+    "notebooks": {
+      "path": "notebooks",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1796798685518,
+      "keyFiles": [
+        "day07_python_basics.ipynb",
+        "day08_region_resources.ipynb"
+      ]
+    },
+    "original": {
+      "path": "original",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1796798685519,
+      "keyFiles": [
+        "pyproject.toml"
+      ]
+    },
+    "reports": {
+      "path": "reports",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1796798685520,
+      "keyFiles": [
+        "day08_check_list.csv",
+        "day08_my_gu_list.csv",
+        "day08_profile.csv"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1796798685521,
+      "keyFiles": []
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1796798685522,
+      "keyFiles": [
+        "test_regions.py"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "days/day08/tools/make_er_visits.py",
+      "accessCount": 1,
+      "lastAccessed": 1796798815356,
+      "type": "file"
+    },
+    {
+      "path": "data/synthetic/day09_kind_codes.csv",
+      "accessCount": 1,
+      "lastAccessed": 1796868863546,
+      "type": "file"
+    },
+    {
+      "path": "data/synthetic/day09_population_synth.csv",
+      "accessCount": 1,
+      "lastAccessed": 1796868863879,
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "accessCount": 1,
+      "lastAccessed": 1796880616373,
+      "type": "file"
+    },
+    {
+      "path": "data/보건복지부_병원 종사 의료인력 수_시도별_20231231.csv",
+      "accessCount": 1,
+      "lastAccessed": 1796884103966,
+      "type": "file"
+    },
+    {
+      "path": "data/보건복지부_병원 및 의원 수_의료기관 종류별_시도별_20241231.csv",
+      "accessCount": 1,
+      "lastAccessed": 1796884104633,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
